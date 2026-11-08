@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to `laravel-jobs-reference` are documented here.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). This is a
+reference application, not a published package, so it carries no version numbers; changes
+accumulate under `Unreleased`.
+
+> **History before 2026-11-08 is not recorded here.** This file starts with the change that
+> introduced it; earlier work is described by the git log.
+
+## [Unreleased]
+
+### Fixed
+
+- **Running the tests could wipe the development database.** `phpunit.xml` set
+  `DB_CONNECTION=sqlite` and `DB_DATABASE=:memory:` as plain `<env>` entries. When the process
+  environment already sets `DB_CONNECTION` (many hosting setups do, and so do local tools that
+  give every process its dev database), a plain `<env>` does not override it, and Laravel
+  reads `$_SERVER` before `$_ENV`. The suite then ran against that real database, and
+  `RefreshDatabase` dropped its tables. `DB_CONNECTION`, `DB_DATABASE` and `DB_URL` are now
+  forced with both `<env force="true">` and `<server force="true">`, with a comment saying
+  why. A new test, `tests/Unit/TestDatabaseIsolationTest.php`, checks that the suite's
+  default connection is an in-memory sqlite database. It failed before this fix with
+  `DB_CONNECTION=pgsql` in the environment, and passes after.
