@@ -11,6 +11,10 @@ accumulate under `Unreleased`.
 
 ## [Unreleased]
 
+### Changed
+
+- CI: re-pin org third-party allowlist to 2614224
+
 ### Fixed
 
 - **Running the tests could wipe the development database.** `phpunit.xml` set
