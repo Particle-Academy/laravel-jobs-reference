@@ -13,6 +13,8 @@ accumulate under `Unreleased`.
 
 ### Changed
 
+- Widened the `particle-academy/laravel-jobs` range from `^0.5` to `>=0.5 <2.0` (safe: only adds candidates; nothing to do).
+- Widened the `@particle-academy/job-board` range from `^0.5.0` to `>=0.5.0 <2.0` (safe: only adds candidates; nothing to do).
 - CI: re-pin org third-party allowlist to 2614224
 
 ### Fixed

@@ -19,7 +19,7 @@
         "vitest": "^5.0.3"
     },
     "dependencies": {
-        "@particle-academy/job-board": "^0.5.0",
+        "@particle-academy/job-board": ">=0.5.0 <2.0",
         "axios": "^1.20.0"
     },
     "overrides": {
