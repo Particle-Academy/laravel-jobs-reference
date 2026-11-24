@@ -16,6 +16,7 @@ accumulate under `Unreleased`.
 - Widened the `particle-academy/laravel-jobs` range from `^0.5` to `>=0.5 <2.0` (safe: only adds candidates; nothing to do).
 - Widened the `@particle-academy/job-board` range from `^0.5.0` to `>=0.5.0 <2.0` (safe: only adds candidates; nothing to do).
 - CI: re-pin org third-party allowlist to 2614224
+- Raised the `php` requirement from `^8.3` to `^8.4`, the kit 0.5 platform floor. CI already ran on 8.4; nothing to do unless you run this app on PHP 8.3.
 
 ### Fixed
 
