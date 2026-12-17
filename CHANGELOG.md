@@ -11,6 +11,10 @@ accumulate under `Unreleased`.
 
 ## [Unreleased]
 
+### Security
+
+- Patch the Vite development dependency tree for GHSA-p4f5-76q4-ffq7; dev-server only; the published package is unchanged.
+
 ### Changed
 
 - Widened the `particle-academy/laravel-jobs` range from `^0.5` to `>=0.5 <2.0` (safe: only adds candidates; nothing to do).
