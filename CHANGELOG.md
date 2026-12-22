@@ -13,6 +13,8 @@ accumulate under `Unreleased`.
 
 ### Security
 
+- Patch the Axios lock to 1.23.0 for GHSA-6746-99mh-37fc (unsafe inherited unsubscribe during fetch AbortSignal cleanup), removing its now-unused proxy-from-env child. Application version ranges are unchanged.
+
 - Patch the committed Guzzle dependency lock to 8.8.1 for GHSA-2g6w-c7gx-fxj8
   (URI reparse host-check bypass), with its required promises 3.2.0 and PSR-7
   3.7.0 children. Existing package constraints are unchanged.
