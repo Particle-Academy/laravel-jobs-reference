@@ -13,6 +13,10 @@ accumulate under `Unreleased`.
 
 ### Security
 
+- Patch the committed Guzzle dependency lock to 8.8.1 for GHSA-2g6w-c7gx-fxj8
+  (URI reparse host-check bypass), with its required promises 3.2.0 and PSR-7
+  3.7.0 children. Existing package constraints are unchanged.
+
 - Patch the Vite development dependency tree for GHSA-p4f5-76q4-ffq7; dev-server only; the published package is unchanged.
 
 ### Changed
