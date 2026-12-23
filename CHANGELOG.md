@@ -13,6 +13,9 @@ accumulate under `Unreleased`.
 
 ### Security
 
+- The lockfile moves league/commonmark to 2.11.1 (GHSA-3jp3-hwvj-8g9p): crafted
+  Markdown could use up a site's memory.
+
 - Patch the Axios lock to 1.23.0 for GHSA-6746-99mh-37fc (unsafe inherited unsubscribe during fetch AbortSignal cleanup), removing its now-unused proxy-from-env child. Application version ranges are unchanged.
 
 - Patch the committed Guzzle dependency lock to 8.8.1 for GHSA-2g6w-c7gx-fxj8
