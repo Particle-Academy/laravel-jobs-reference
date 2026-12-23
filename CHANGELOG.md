@@ -13,6 +13,10 @@ accumulate under `Unreleased`.
 
 ### Security
 
+- The lockfile moves laravel/framework to 13.49.0, nesbot/carbon to 3.16.1 and the
+  Symfony components to patched releases, closing the advisories published up to
+  December 2026, and laravel/pint to its patched release.
+
 - The lockfile moves league/commonmark to 2.11.1 (GHSA-3jp3-hwvj-8g9p): crafted
   Markdown could use up a site's memory.
 
