@@ -13,6 +13,10 @@ accumulate under `Unreleased`.
 
 ### Security
 
+- Patch the committed Nette Utils lock to 4.1.7 for
+  PKSA-n1cr-865k-z8y6 (GHSA-hccp-p4jh-xqp3), preserving the existing
+  application constraints and every other locked package.
+
 - The lockfile moves laravel/framework to 13.49.0, nesbot/carbon to 3.16.1 and the
   Symfony components to patched releases, closing the advisories published up to
   December 2026, and laravel/pint to its patched release.
